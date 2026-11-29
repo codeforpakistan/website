@@ -3,7 +3,7 @@ title: "Talent is not Scarce, Opportunity is"
 slug: "talent-is-not-scarce-opportunity-is"
 summary: "Mentorship is not simply helping one person grow; it is creating a multiplier effect, where women open doors for others."
 image: "/media/stories/karishma.jpg"
-date: "2026-11-28"
+date: "2026-11-29"
 ---
 For Karishma Zakaullah, this is an important distinction when looking at the potential of young women entering the technology sector. Across Khyber Pakhtunkhwa, women graduate with qualifications, ambition, and the willingness to learn. Yet many lack access to the practical experience, professional networks, and mentorship needed to turn their academic knowledge into meaningful opportunities.
 
