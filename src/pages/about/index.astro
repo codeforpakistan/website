@@ -7,7 +7,9 @@ import GetInvolved from '../../components/GetInvolved.astro';
 
 const people = await getCollection('people');
 
-const randomPeople = [...people];
+const randomPeople = people.filter((person) =>
+  ['staff', 'board'].includes(person.data.group.toLowerCase().trim())
+);
 for (let index = randomPeople.length - 1; index > 0; index -= 1) {
   const swapIndex = Math.floor(Math.random() * (index + 1));
   [randomPeople[index], randomPeople[swapIndex]] = [randomPeople[swapIndex], randomPeople[index]];
