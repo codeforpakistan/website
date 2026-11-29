@@ -16,7 +16,16 @@ Where the original [FloodLight](https://codeforpakistan.org/stories/floodlight-s
 The shift is not only technical. Nigraan places greater emphasis on community participation, institutional coordination, and verified information, recognising that effective disaster response depends on more than collecting reports. It depends on making information useful to the organisations and communities that need to act on it.
 Between April and September 2026, the initiative focused on stakeholder consultations, community outreach, platform design, and technical preparation. This included community focus group discussions, key informant interviews, and engagement with government departments, NGOs, emergency-response organisations, and communities in disaster-prone areas.
 
-53 stakeholder engagements     396 participants and respondents
+<div class="grid grid-cols-2 gap-4 my-8">
+  <div class="rounded-lg border border-gray-200 p-6 text-center">
+    <div class="text-4xl font-bold text-sky-600">53</div>
+    <div class="text-gray-600">stakeholder engagements</div>
+  </div>
+  <div class="rounded-lg border border-gray-200 p-6 text-center">
+    <div class="text-4xl font-bold text-sky-600">396</div>
+    <div class="text-gray-600">participants and respondents</div>
+  </div>
+</div>
 
 The engagement included 22 community focus group discussions. The web and mobile applications have been deployed, and NGO partners and volunteers are using the platform for testing and improvements.
 
