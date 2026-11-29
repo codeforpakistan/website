@@ -1,7 +1,7 @@
 ---
 title: "Talent is not Scarce, Opportunity is"
 slug: "talent-is-not-scarce-opportunity-is"
-summary: "Talent is not scarce in Khyber Pakhtunkhwa, but opportunities and exposure are"
+summary: "Mentorship is not simply helping one person grow; it is creating a multiplier effect, where women open doors for others."
 image: "/media/stories/karishma.jpg"
 date: "2026-11-28"
 ---
