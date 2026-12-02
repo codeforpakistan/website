@@ -7,6 +7,7 @@ import EventCard from "../components/cards/EventCard.astro"
 import GetInvolved from "../components/GetInvolved.astro"
 import HeroSection from "../components/HeroSection.astro"
 import { sortByDateDesc } from "../utils/sortByDateDesc"
+import GivingTuesday from "../components/GivingTuesday.astro"
 
 const stories = await getCollection("stories")
 const sortedStories = sortByDateDesc(stories)
@@ -112,7 +113,7 @@ const recentEvents = sortedEvents.slice(0, 3)
         </section>
 
         <!-- Get Involved Section -->
-        <GetInvolved />
+        <GivingTuesday />
       </div>
     </div>
   </div>

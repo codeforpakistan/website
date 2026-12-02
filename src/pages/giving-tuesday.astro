@@ -1,0 +1,96 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import StoryCard from '../components/cards/StoryCard.astro';
+---
+
+<MainLayout title="Giving Tuesday">
+  <div class="py-8">
+    <div class="mb-6 space-y-2">
+      <h1 class="text-3xl md:text-6xl tracking-tight">Allow Her to Build</h1>
+      <h2 class="text-lg md:text-3xl font-light text-gray-700">
+        Talent exists everywhere. Opportunity does not.
+      </h2>
+    </div>
+
+    <div class="flex flex-col md:flex-row gap-4 md:gap-8 lg:gap-12 xl:gap-16">
+      <article class="flex-grow max-w-5xl text-gray-700 leading-relaxed">
+        <img
+          src="/img/tuesday.jpg"
+          alt="Participants and mentors of the KP Women Civic Digital Internship Program"
+          class="w-full h-auto rounded-lg"
+          loading="eager"
+        />
+
+
+
+        <section class="py-8 space-y-4">
+          <p>
+            Across Khyber Pakhtunkhwa, young women graduate with the ambition and ability to pursue careers in technology. But a degree alone does not always provide access to the practical experience, professional networks, mentorship, and exposure needed to take the next step.
+            For women from communities where these opportunities are limited, the gap between what they can do and what they have the opportunity to pursue can be even wider.
+          </p>
+          <p>
+            Through the <a class="link" href="https://codeforpakistan.org/programs/internships">KP Women Civic Digital Internship Program</a>,
+            delivered in partnership with the Khyber Pakhtunkhwa Information Technology Board (KPITB), we are helping women move beyond theoretical learning and develop the skills and experience to contribute to meaningful work in technology and civic innovation.
+            The program connects participants with technical training, experienced mentors, professional guidance, and opportunities to apply their learning to real-world civic challenges.
+          </p>
+          <p>Through the program, they will have opportunities to:</p>
+          <ul class="pl-6 list-disc space-y-2">
+            <li>Develop skills in Artificial Intelligence, Web Development, Mobile Application Development, and UX/UI Design.</li>
+            <li>Learn from experienced local and international mentors and trainers.</li>
+            <li>Strengthen their professional communication, collaboration, and problem-solving skills.</li>
+            <li>Gain practical exposure to technology projects and government departments.</li>
+            <li>Explore how civic technology can address public-sector challenges and contribute to better services.</li>
+          </ul>
+          <p>
+            The aim is not simply to help women learn how to use technology. It is to help them build the confidence and capabilities to apply what they know, pursue professional opportunities, and contribute to solutions that serve their communities.
+          </p>
+          <div class="grid grid-cols-3 gap-2 sm:gap-4">
+            <div class="rounded-lg border bg-white p-3 text-center sm:p-6">
+              <p class="text-2xl font-semibold text-gray-900 sm:text-3xl">75</p>
+              <p>women graduates</p>
+            </div>
+            <div class="rounded-lg border bg-white p-3 text-center sm:p-6">
+              <p class="text-2xl font-semibold text-gray-900 sm:text-3xl">97%</p>
+              <p>graduation rate</p>
+            </div>
+            <div class="rounded-lg border bg-white p-3 text-center sm:p-6">
+              <p class="text-2xl font-semibold text-gray-900 sm:text-3xl">64%</p>
+              <p>employment rate</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <StoryCard
+              href="/stories/from-learning-to-leading"
+              image="/media/stories/marwa.jpg"
+              title="From Learning to Leading"
+              summary="Marwa’s journey is one example of what access to technology skills, mentorship, and practical experience can make possible."
+              date="2026-11-28"
+            />
+            <StoryCard
+              href="/stories/talent-is-not-scarce-opportunity-is"
+              image="/media/stories/karishma.jpg"
+              title="Talent is not Scarce, Opportunity is"
+              summary="Mentorship is not simply helping one person grow; it is creating a multiplier effect, where women open doors for others."
+              date="2026-11-29"
+            />
+          </div>
+          <h2 class="heading">Help make the fourth cycle possible</h2>
+          <p>
+            This Giving Tuesday, Code for Pakistan is raising <strong>US$5,000–US$7,000</strong> to support delivery of the fourth cycle of the KP Women Civic Digital Internship Program.
+            Your contribution will support the training, mentorship, technical expertise, coordination, and practical learning opportunities that make the program possible.
+          </p>
+          <p>
+            This is a program-level fundraising effort. Intern stipends are provided separately by KPITB. Contributions will help strengthen the learning experience and professional support available to participants.
+          </p>
+          <p>
+            Whether you contribute, share this appeal, or introduce us to someone who may be interested in supporting the program, you can help create more opportunities for women to learn, build, and contribute.
+          </p>
+          <a class="btn btn-lg btn-warning" href="https://www.paypal.com/donate/?hosted_button_id=BMRTQ3FT2KPAL">
+            Support the fourth cycle
+          </a>
+        </section>
+
+      </article>
+    </div>
+  </div>
+</MainLayout>
