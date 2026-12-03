@@ -27,4 +27,4 @@ Building a stronger civic-tech ecosystem requires more than technology alone. It
 
 Through the **KP Women Civic Digital Internship Program**, Code for Pakistan is investing in young women, equipping them with practical technology skills, mentorship, and opportunities to explore how innovation can serve the public good.
 
-This Giving Tuesday, [support](https://www.paypal.com/donate/?hosted_button_id=BMRTQ3FT2KPAL) the fourth cycle of the program and help 50 other women move from potential to participation, and from learning to contributing.
+This Giving Tuesday, [support](https://www.zeffy.com/en-US/donation-form/donate-to-improve-communities) the fourth cycle of the program and help 50 other women move from potential to participation, and from learning to contributing.
