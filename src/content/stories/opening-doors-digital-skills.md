@@ -3,7 +3,7 @@ title: "Opening Doors Through Digital Skills"
 slug: "opening-doors-digital-skills"
 summary: "Digitalization for Women’s Economic Empowerment (D4WEE) | UN Women Pakistan"
 image: "/media/stories/d4wee_c1.jpg"
-date: "2026-06-06"
+date: "2026-06-24"
 ---
 
 What began as a pilot involving around **100 women learners** has grown into a full-scale digital learning program, bringing new opportunities for women across Khyber Pakhtunkhwa.

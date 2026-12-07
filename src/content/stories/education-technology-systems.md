@@ -3,7 +3,7 @@ title: "Education, Technology and Public Systems"
 slug: "conversations-collective-action"
 summary: "How a multi-stakeholder dialogue explored the challenges and opportunities for technology-enabled education in Balochistan."
 image: "/media/stories/quetta_guftugu.jpg"
-date: "2026-05-06"
+date: "2026-05-05"
 ---
 Technology can play an important role in making public services more accessible, responsive, and effective. But meaningful digital transformation begins with understanding the systems in which technology is expected to work, the people who rely on them, and the challenges that existing institutions face.
 
