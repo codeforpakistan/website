@@ -7,7 +7,7 @@ date: "2026-10-06"
 ---
 A disaster rarely begins with the moment it reaches the headlines. For the people living through it, the warning signs, urgent needs, and gaps in information often emerge much earlier. Being able to share those signals, and ensuring they reach the people who can act, can make a meaningful difference.
 
-Through [FloodLight](https://pak-flood.ushahidi.io/views/map), Code for Pakistan explored how community-driven, real-time information sharing could strengthen disaster response, preparedness, and recovery. Consultations across Sindh, Balochistan, and Islamabad Capital Territory highlighted the importance of timely information, stronger coordination, and communication during emergencies.
+Through [FloodLight](https://pak-flood.ushahidi.io/views/map) which was deployed rapidly in the aftermath of the 2022 floods, Code for Pakistan explored how community-driven, real-time information sharing could strengthen disaster response, preparedness, and recovery. Consultations across Sindh, Balochistan, and Islamabad Capital Territory highlighted the importance of timely information, stronger coordination, and communication during emergencies.
 
 Building on this foundation, the initiative has evolved into Nigraan, a community-focused, multi-hazard disaster preparedness and coordination platform. It enables communities to report disaster-related conditions and urgent needs, so government agencies, NGOs, and emergency responders can access verified information and coordinate preparedness, response, and recovery efforts.
 
