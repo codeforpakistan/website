@@ -9,7 +9,7 @@ Technology can play an important role in making public services more accessible,
 
 Education is one such area. In Balochistan, where access to quality education remains a significant challenge, exploring the role of technology requires looking beyond digital tools and platforms to understand the broader education ecosystem, its institutional challenges, and the conditions needed to make technology meaningful.
 
-Recognizing the importance of these conversations, Code for Pakistan, in collaboration with AID Balochistan, convened a Guftugu on education technology on 5 May 2026 at the Quetta Press Club.
+Recognizing the importance of these conversations, Code for Pakistan, in collaboration with [AID Balochistan](https://aidbalochistan.com/), convened a Guftugu on education technology on 5 May 2026 at the Quetta Press Club.
 
 ### Bringing perspectives together
 

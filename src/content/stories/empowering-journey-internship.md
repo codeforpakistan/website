@@ -7,8 +7,6 @@ date: "2024-01-02"
 ---
 Osmia, a Computer Science graduate from Malakand University was in Peshawar to deliver her baby when she came across a social media post that changed her life. Code for Pakistan, in partnership with the [KP IT Board](https://www.kpitb.gov.pk/digital-skills) and the World Bank, was inviting women from the region to apply for the Khyber Pakhtunkhwa (KP) Women's Civic Digital Internship 2023.
 
-![](/media/stories/1Ia4CRNuGO0VX1Avpjm0SEw.jpg)
-
 Osmia, a resident of Timergara, a beautiful town located on the footsteps of snow-capped mountains in Lower Dir, was confronted with cultural and geographical barriers that often dissuade women in her village from seeking employment outside their homes. She recalls, "_I didn't even know where to start."_
 
 ### _The Leap of Faith as a New Mother_
